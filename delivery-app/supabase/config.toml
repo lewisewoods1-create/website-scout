@@ -1,0 +1,5 @@
+# Supabase CLI config (only the bits that differ from defaults).
+project_id = "local-delivery"
+
+[functions.stripe-webhook]
+verify_jwt = false
