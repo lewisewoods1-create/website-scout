@@ -57,9 +57,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero .ctas{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
 .btn-white{background:#fff;color:var(--ink)}
 .btn-white:hover{background:var(--peri)}
-.textlink{color:#fff;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:rgba(255,255,255,.45);white-space:nowrap}
-.textlink:hover{text-decoration-color:#fff}
-.textlink span{color:var(--peri);font-weight:400;margin-right:6px}
+.textlink{color:var(--peri);text-decoration:none;white-space:nowrap}
+.textlink b{color:#fff;font-weight:600;margin-left:6px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:rgba(255,255,255,.45)}
+.textlink:hover b{text-decoration-color:#fff}
 @media(max-width:700px){.hero{background-position:70% center;min-height:640px}.hero::before{background:linear-gradient(0deg,rgba(10,18,36,.95) 0%,rgba(10,18,36,.75) 55%,rgba(10,18,36,.35) 100%)}}
 
 /* facts */
@@ -227,7 +227,7 @@ footer a:hover{color:#fff}
     <p class="lead">Installation, refurbishment, maintenance and confined space entry &amp; rescue. Trusted by the UK's leading utility providers and principal contractors on complex projects.</p>
     <div class="ctas">
       <a class="btn btn-white" href="#contact">Discuss your project</a>
-      <a class="textlink" href="tel:+441254279559"><span>or call</span>01254 279559</a>
+      <a class="textlink" href="tel:+441254279559">or call<b>01254 279559</b></a>
     </div>
   </div>
 </section>
